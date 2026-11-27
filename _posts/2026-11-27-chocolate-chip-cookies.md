@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Chocolate Chip Cookies"
-tags: Cookies
+tags: Cookies Baking
 ---
 
 # Chocolate Chip Cookies
@@ -13,7 +13,7 @@ tags: Cookies
 - 150 g brown sugar
 - 2 eggs (room temperature)
 - 2 tbsp vanilla
-- 60 g sourdough starter (optional)
+- 60 g sourdough starter discard (optional)
 - 7.5 g salt
 - 1.5 tsp cornstarch
 - 1 1/4 tsp baking soda
