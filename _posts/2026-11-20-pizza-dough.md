@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Pizza Dough"
-tags: Italy Pizza
+tags: Baking Italy Pizza
 ---
 
 # Pizza Dough

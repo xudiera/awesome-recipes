@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "French Bread"
-tags: Bread France
+tags: Baking Bread France
 ---
 
 # French Bread

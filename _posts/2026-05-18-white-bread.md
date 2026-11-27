@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "White Bread"
-tags: Bread Zojirushi
+tags: Baking Bread Zojirushi
 ---
 
 # White Bread
